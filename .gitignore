@@ -1,30 +1,4 @@
 # Byte-compiled / cache
 __pycache__/
-*.py[cod]
-*.pyo
-*.pyd
-
-# Environments
-.venv/
-env/
-venv/
-ENV/
-
-# Flask instance & sqlite
-instance/
-*.db
-*.sqlite3
-
-# Secrets
-.env
-
-# Logs
-*.log
-
-# IDE / editor
-.vscode/
 .idea/
 
-# OS junk
-.DS_Store
-Thumbs.db
